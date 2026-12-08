@@ -1,0 +1,9 @@
+{
+  "rules": [
+    {"pattern": "*.tmp", "older_than_days": 3},
+    {"pattern": "*.log", "older_than_days": 30},
+    {"pattern": "*", "older_than_days": 90, "min_size_kb": 1024}
+  ],
+  "exclude": ["*.keep", "importante"],
+  "remove_empty_dirs": true
+}
